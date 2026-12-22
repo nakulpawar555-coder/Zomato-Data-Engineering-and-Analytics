@@ -1,0 +1,13 @@
+// Optional. Run in DAX Query View to check the connected model.
+EVALUATE
+ROW(
+    "Order rows", COUNTROWS(FCT_ORDERS),
+    "Distinct orders", [Total Orders],
+    "Order item rows", COUNTROWS(FACT_ORDER_ITEMS),
+    "Restaurants", [Total Restaurants],
+    "Registered customers", [Total Registered Customers],
+    "Food IDs", DISTINCTCOUNT(DIM_FOOD[F_ID]),
+    "Delivered orders", [Delivered Orders],
+    "Total sales", [Total Sales],
+    "Sales from delivered rows", CALCULATE(SUM(FCT_ORDERS[SALES_AMOUNT]), FCT_ORDERS[IS_DELIVERED] = TRUE())
+)

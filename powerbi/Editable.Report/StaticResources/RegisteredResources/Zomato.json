@@ -1,0 +1,14 @@
+{
+  "name": "Zomato V2",
+  "dataColors": [
+    "#E32643",
+    "#485F90",
+    "#AEBFDB",
+    "#0B8066",
+    "#F69071",
+    "#233853"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#172238",
+  "tableAccent": "#E32643"
+}

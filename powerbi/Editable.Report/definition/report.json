@@ -1,0 +1,83 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/2.1.0/schema.json",
+  "themeCollection": {
+    "customTheme": {
+      "name": "Zomato.json",
+      "reportVersionAtImport": "5.55",
+      "type": "RegisteredResources"
+    }
+  },
+  "resourcePackages": [
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Canvas0.png",
+          "path": "Canvas0.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icon0.png",
+          "path": "Icon0.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas1.png",
+          "path": "Canvas1.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icon1.png",
+          "path": "Icon1.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas2.png",
+          "path": "Canvas2.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icon2.png",
+          "path": "Icon2.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas3.png",
+          "path": "Canvas3.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icon3.png",
+          "path": "Icon3.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas4.png",
+          "path": "Canvas4.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icon4.png",
+          "path": "Icon4.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas5.png",
+          "path": "Canvas5.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icon5.png",
+          "path": "Icon5.png",
+          "type": "Image"
+        },
+        {
+          "name": "Zomato.json",
+          "path": "Zomato.json",
+          "type": "CustomTheme"
+        }
+      ]
+    }
+  ]
+}

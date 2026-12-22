@@ -1,0 +1,2 @@
+_idx,user_id,name,email,password,age,gender,marital_status,occupation,monthly_income,education,family_size
+0,1,Demo A,,,32,Other,,,,,2

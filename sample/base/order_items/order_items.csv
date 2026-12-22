@@ -1,0 +1,5 @@
+order_item_id,order_id,r_id,f_id,price,quantity,line_amount
+1,101,11,F1,280,1,280
+2,101,11,F2,140,1,140
+3,102,11,F1,280,1,280
+4,103,11,F2,140,1,140

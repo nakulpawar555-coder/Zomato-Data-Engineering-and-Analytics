@@ -1,0 +1,138 @@
+DEMO MODEL   /   34 DAX MEASURES
+Compare these with your existing formulas. Each definition is a separate measure.
+
+// 01 - Sales and Revenue
+Total Sales =
+CALCULATE(SUM(FCT_ORDERS[SALES_AMOUNT]), KEEPFILTERS(FCT_ORDERS[IS_DELIVERED] = TRUE()))
+
+// 01 - Sales and Revenue
+Total Discount =
+CALCULATE(SUM(FCT_ORDERS[DISCOUNT]), KEEPFILTERS(FCT_ORDERS[IS_DELIVERED] = TRUE()))
+
+// 01 - Sales and Revenue
+Total Delivery Fees =
+CALCULATE(SUM(FCT_ORDERS[DELIVERY_FEE]), KEEPFILTERS(FCT_ORDERS[IS_DELIVERED] = TRUE()))
+
+// 01 - Sales and Revenue
+Average Order Value =
+DIVIDE([Total Sales],[Delivered Orders])
+
+// 02 - Orders and Delivery
+Total Orders =
+DISTINCTCOUNTNOBLANK(FCT_ORDERS[ORDER_ID])
+
+// 02 - Orders and Delivery
+Delivered Orders =
+CALCULATE([Total Orders], KEEPFILTERS(FCT_ORDERS[IS_DELIVERED] = TRUE())) + 0
+
+// 02 - Orders and Delivery
+Undelivered Orders =
+[Total Orders]-[Delivered Orders]
+
+// 02 - Orders and Delivery
+Delivery Success Rate =
+DIVIDE([Delivered Orders],[Total Orders])
+
+// 02 - Orders and Delivery
+Average Delivery Time =
+CALCULATE(AVERAGE(FCT_ORDERS[DELIVERY_TIME_MIN]), KEEPFILTERS(FCT_ORDERS[IS_DELIVERED] = TRUE()))
+
+// 03 - Customer Analytics
+Total Registered Customers =
+DISTINCTCOUNTNOBLANK(DIM_CUSTOMER[CUSTOMER_ID])
+
+// 03 - Customer Analytics
+Total Customers Ordering =
+DISTINCTCOUNTNOBLANK(FCT_ORDERS[CUSTOMER_ID])
+
+// 03 - Customer Analytics
+Active Customers =
+CALCULATE([Total Customers Ordering], KEEPFILTERS(FCT_ORDERS[IS_DELIVERED] = TRUE()))
+
+// 03 - Customer Analytics
+Repeat Customers =
+COUNTROWS(FILTER(VALUES(FCT_ORDERS[CUSTOMER_ID]), NOT ISBLANK(FCT_ORDERS[CUSTOMER_ID]) && [Delivered Orders]>1))+0
+
+// 03 - Customer Analytics
+Repeat Customer Rate =
+DIVIDE([Repeat Customers],[Active Customers])
+
+// 03 - Customer Analytics
+Average Sales Per Active Customer =
+DIVIDE([Total Sales],[Active Customers])
+
+// 04 - Restaurant Analytics
+Total Restaurants =
+DISTINCTCOUNTNOBLANK(DIM_RESTAURANTS[RESTAURANT_ID])
+
+// 04 - Restaurant Analytics
+Active Restaurants =
+CALCULATE(DISTINCTCOUNTNOBLANK(FCT_ORDERS[RESTAURANT_ID]), KEEPFILTERS(FCT_ORDERS[IS_DELIVERED] = TRUE()))
+
+// 04 - Restaurant Analytics
+Average Sales Per Active Restaurant =
+DIVIDE([Total Sales],[Active Restaurants])
+
+// 04 - Restaurant Analytics
+Total Reviews =
+COUNTROWS(FCT_REVIEWS)
+
+// 04 - Restaurant Analytics
+Average Review Rating =
+AVERAGE(FCT_REVIEWS[RATING])
+
+// 05 - Food Analytics
+Total Food Items Sold =
+CALCULATE(SUM(FACT_ORDER_ITEMS[QUANTITY]), KEEPFILTERS(FCT_ORDERS[IS_DELIVERED] = TRUE()))
+
+// 05 - Food Analytics
+Unique Food Items Sold =
+CALCULATE(DISTINCTCOUNTNOBLANK(FACT_ORDER_ITEMS[F_ID]), KEEPFILTERS(FCT_ORDERS[IS_DELIVERED] = TRUE()))
+
+// 05 - Food Analytics
+Total Food Sales =
+CALCULATE(SUM(FACT_ORDER_ITEMS[LINE_AMOUNT]), KEEPFILTERS(FCT_ORDERS[IS_DELIVERED] = TRUE()))
+
+// 05 - Food Analytics
+Average Selling Price Per Item =
+DIVIDE([Total Food Sales],[Total Food Items Sold])
+
+// 05 - Food Analytics
+Average Items Per Delivered Order =
+DIVIDE([Total Food Items Sold],[Delivered Orders])
+
+// 06 - Time Intelligence
+Previous Month Sales =
+CALCULATE([Total Sales],DATEADD(DIM_DATE[DATE_DAY],-1,MONTH))
+
+// 06 - Time Intelligence
+Previous Year Sales =
+CALCULATE([Total Sales],SAMEPERIODLASTYEAR(DIM_DATE[DATE_DAY]))
+
+// 06 - Time Intelligence
+MoM Sales Growth =
+DIVIDE([Total Sales]-[Previous Month Sales],[Previous Month Sales])
+
+// 06 - Time Intelligence
+YoY Sales Growth =
+DIVIDE([Total Sales]-[Previous Year Sales],[Previous Year Sales])
+
+// 06 - Time Intelligence
+MTD Sales =
+TOTALMTD([Total Sales],DIM_DATE[DATE_DAY])
+
+// 06 - Time Intelligence
+QTD Sales =
+TOTALQTD([Total Sales],DIM_DATE[DATE_DAY])
+
+// 06 - Time Intelligence
+YTD Sales =
+TOTALYTD([Total Sales],DIM_DATE[DATE_DAY])
+
+// 06 - Time Intelligence
+Rolling 3M Sales =
+CALCULATE([Total Sales],DATESINPERIOD(DIM_DATE[DATE_DAY],MAX(DIM_DATE[DATE_DAY]),-3,MONTH))
+
+// 06 - Time Intelligence
+Rolling 12M Sales =
+CALCULATE([Total Sales],DATESINPERIOD(DIM_DATE[DATE_DAY],MAX(DIM_DATE[DATE_DAY]),-12,MONTH))

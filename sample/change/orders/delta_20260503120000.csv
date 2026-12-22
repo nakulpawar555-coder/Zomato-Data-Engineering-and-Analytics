@@ -1,0 +1,3 @@
+order_id,order_timestamp,order_date,user_id,r_id,restaurant_city,cuisine,items_count,sales_qty,subtotal,discount,delivery_fee,gst,sales_amount,currency,payment_method,order_status,customer_rating,delivery_time_min
+103,2026-05-02 10:00:00,2026-05-02,1,11,Mumbai,Indian,1,1,140,0,0,0,140,INR,UPI,Delivered,4,25
+104,2026-05-02 10:00:00,2026-05-02,1,11,Mumbai,Indian,1,1,280,0,0,0,280,INR,UPI,Delivered,4,25

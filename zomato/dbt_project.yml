@@ -1,0 +1,11 @@
+name: zomato
+version: '1.0.0'
+profile: zomato
+models:
+  zomato:
+    staging:
+      +materialized: view
+      +schema: STAGING
+    marts:
+      +materialized: table
+      +schema: MARTS

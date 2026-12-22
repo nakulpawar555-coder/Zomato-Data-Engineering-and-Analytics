@@ -1,0 +1,27 @@
+.env*
+.venv/
+venv/
+*.whl
+*.log
+logs/
+target/
+dbt_packages/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+profiles.yml
+zomato_local.json
+*.pem
+*.p8
+*.key
+*.pbix
+*.pbit
+.pbi/
+*.abf
+*.zip
+*.parquet
+*.csv
+!sample/**/*.csv
+!powerbi/Visual fields.csv
+private/

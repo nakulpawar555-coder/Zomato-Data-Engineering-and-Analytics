@@ -1,0 +1,6 @@
+{
+  "mode": "preview",
+  "stage": "ZOMATO.RAW.ZOMATO_S3_KEY_STAGE",
+  "format": "ZOMATO.RAW.CSV_FMT",
+  "confirmed_url": "s3://YOUR-BUCKET/raw/"
+}

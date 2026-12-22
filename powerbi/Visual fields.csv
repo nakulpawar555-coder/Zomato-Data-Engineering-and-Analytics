@@ -1,0 +1,93 @@
+﻿Page,Visual,Label,Role,Field or measure,X,Y,Width,Height
+Home,card,Total Registered Customers,Values,KPI_Measures.Total Registered Customers,557,196,238,54
+Home,card,Total Orders,Values,KPI_Measures.Total Orders,64,196,238,54
+Home,card,Total Restaurants,Values,KPI_Measures.Total Restaurants,311,196,238,54
+Home,card,@DIM_FOOD.F_ID,Values,Count(DIM_FOOD.F_ID),804,196,238,54
+Home,card,@DIM_DATE.YEAR_MONTH_SORT,Values,Count(DIM_DATE.YEAR_MONTH_SORT),1050,196,238,54
+Summary,card,Average Selling Price Per Item,Values,KPI_Measures.Average Selling Price Per Item,658,510,202,54
+Summary,card,Total Sales,Values,KPI_Measures.Total Sales,44,212,280,56
+Summary,card,Repeat Customer Rate,Values,KPI_Measures.Repeat Customer Rate,660,212,280,56
+Summary,card,Undelivered Orders,Values,KPI_Measures.Undelivered Orders,968,212,280,56
+Summary,slicer,City,Values,DIM_RESTAURANTS.CITY,1100,93,207,70
+Summary,card,Repeat Customers,Values,KPI_Measures.Repeat Customers,658,445,202,54
+Summary,card,Previous Year Sales,Values,KPI_Measures.Previous Year Sales,658,380,202,54
+Summary,card,YoY Sales Growth,Values,KPI_Measures.YoY Sales Growth,352,212,280,56
+Summary,card,Delivery Success Rate,Values,KPI_Measures.Delivery Success Rate,1079,719,469,63
+Summary,card,Rolling 12M Sales,Values,KPI_Measures.Rolling 12M Sales,52,719,469,63
+Summary,card,Average Sales Per Active Customer,Values,KPI_Measures.Average Sales Per Active Customer,565,719,469,63
+Summary,card,Average Review Rating,Values,KPI_Measures.Average Review Rating,1276,212,280,56
+Summary,slicer,Year,Values,DIM_DATE.YEAR,1337,93,207,70
+Summary,card,Average Delivery Time,Values,KPI_Measures.Average Delivery Time,658,575,202,54
+Customers,card,Total Customers Ordering,Values,KPI_Measures.Total Customers Ordering,352,212,280,56
+Customers,clusteredColumnChart,Repeat customers by quarter,Category,DIM_DATE.QUARTER_NAME,913,370,630,197
+Customers,clusteredColumnChart,Repeat customers by quarter,Y,KPI_Measures.Repeat Customers,913,370,630,197
+Customers,clusteredColumnChart,Repeat customers by quarter,Tooltips,KPI_Measures.Active Customers,913,370,630,197
+Customers,tableEx,Sales by age group,Values,DIM_CUSTOMER.AGE_SEGMENT,58,646,800,197
+Customers,tableEx,Sales by age group,Values,KPI_Measures.Delivered Orders,58,646,800,197
+Customers,tableEx,Sales by age group,Values,KPI_Measures.Total Sales,58,646,800,197
+Customers,tableEx,Sales by age group,Values,KPI_Measures.Average Sales Per Active Customer,58,646,800,197
+Customers,slicer,City,Values,DIM_RESTAURANTS.CITY,1100,93,207,70
+Customers,slicer,Year,Values,DIM_DATE.YEAR,1337,93,207,70
+Customers,clusteredBarChart,Active customers by age group,Category,DIM_CUSTOMER.AGE_SEGMENT,57,370,802,197
+Customers,clusteredBarChart,Active customers by age group,Y,KPI_Measures.Active Customers,57,370,802,197
+Customers,card,Average Sales Per Active Customer,Values,KPI_Measures.Average Sales Per Active Customer,1276,212,280,56
+Customers,card,Active Customers,Values,KPI_Measures.Active Customers,44,212,280,56
+Customers,card,Repeat Customers,Values,KPI_Measures.Repeat Customers,660,212,280,56
+Customers,clusteredBarChart,Repeat customer rate by quarter,Category,DIM_DATE.QUARTER_NAME,913,645,630,197
+Customers,clusteredBarChart,Repeat customer rate by quarter,Y,KPI_Measures.Repeat Customer Rate,913,645,630,197
+Customers,card,Repeat Customer Rate,Values,KPI_Measures.Repeat Customer Rate,968,212,280,56
+Overview,card,Total Orders,Values,KPI_Measures.Total Orders,352,212,280,56
+Overview,donutChart,Weekend sales share (True = weekend),Category,DIM_DATE.IS_WEEKEND,978,645,565,197
+Overview,donutChart,Weekend sales share (True = weekend),Y,KPI_Measures.Total Sales,978,645,565,197
+Overview,card,Total Sales,Values,KPI_Measures.Total Sales,44,212,280,56
+Overview,card,Average Order Value,Values,KPI_Measures.Average Order Value,660,212,280,56
+Overview,clusteredBarChart,Sales by city,Category,DIM_RESTAURANTS.CITY,978,370,565,197
+Overview,clusteredBarChart,Sales by city,Y,KPI_Measures.Total Sales,978,370,565,197
+Overview,slicer,City,Values,DIM_RESTAURANTS.CITY,1100,93,207,70
+Overview,tableEx,Quarterly performance,Values,DIM_DATE.QUARTER_NAME,58,646,865,197
+Overview,tableEx,Quarterly performance,Values,KPI_Measures.Total Sales,58,646,865,197
+Overview,tableEx,Quarterly performance,Values,KPI_Measures.Delivered Orders,58,646,865,197
+Overview,tableEx,Quarterly performance,Values,KPI_Measures.Average Order Value,58,646,865,197
+Overview,tableEx,Quarterly performance,Values,KPI_Measures.YoY Sales Growth,58,646,865,197
+Overview,lineChart,Monthly sales,Category,DIM_DATE.YEAR_MONTH,57,370,867,197
+Overview,lineChart,Monthly sales,Y,KPI_Measures.Total Sales,57,370,867,197
+Overview,lineChart,Monthly sales,Tooltips,KPI_Measures.Previous Year Sales,57,370,867,197
+Overview,lineChart,Monthly sales,Tooltips,KPI_Measures.YoY Sales Growth,57,370,867,197
+Overview,lineChart,Monthly sales,Tooltips,KPI_Measures.MoM Sales Growth,57,370,867,197
+Overview,card,Delivery Success Rate,Values,KPI_Measures.Delivery Success Rate,1276,212,280,56
+Overview,card,Active Customers,Values,KPI_Measures.Active Customers,968,212,280,56
+Overview,slicer,Year,Values,DIM_DATE.YEAR,1337,93,207,70
+Food,card,Average Selling Price Per Item,Values,KPI_Measures.Average Selling Price Per Item,968,212,280,56
+Food,clusteredBarChart,Food sales by restaurant cuisine,Category,DIM_RESTAURANTS.CUISINE,913,645,630,197
+Food,clusteredBarChart,Food sales by restaurant cuisine,Y,KPI_Measures.Total Food Sales,913,645,630,197
+Food,card,Total Food Items Sold,Values,KPI_Measures.Total Food Items Sold,352,212,280,56
+Food,donutChart,Food sales by preference,Category,DIM_FOOD.VEG_OR_NON_VEG,913,370,630,197
+Food,donutChart,Food sales by preference,Y,KPI_Measures.Total Food Sales,913,370,630,197
+Food,card,Unique Food Items Sold,Values,KPI_Measures.Unique Food Items Sold,660,212,280,56
+Food,slicer,Year,Values,DIM_DATE.YEAR,1337,93,207,70
+Food,tableEx,Best sellers by quantity,Values,DIM_FOOD.FOOD_NAME,58,646,800,197
+Food,tableEx,Best sellers by quantity,Values,KPI_Measures.Total Food Items Sold,58,646,800,197
+Food,tableEx,Best sellers by quantity,Values,KPI_Measures.Total Food Sales,58,646,800,197
+Food,tableEx,Best sellers by quantity,Values,KPI_Measures.Average Selling Price Per Item,58,646,800,197
+Food,card,Total Food Sales,Values,KPI_Measures.Total Food Sales,44,212,280,56
+Food,card,Average Items Per Delivered Order,Values,KPI_Measures.Average Items Per Delivered Order,1276,212,280,56
+Food,slicer,City,Values,DIM_RESTAURANTS.CITY,1100,93,207,70
+Food,clusteredBarChart,Top food items by sales,Category,DIM_FOOD.FOOD_NAME,57,370,802,197
+Food,clusteredBarChart,Top food items by sales,Y,KPI_Measures.Total Food Sales,57,370,802,197
+Restaurants & delivery,card,Average Review Rating,Values,KPI_Measures.Average Review Rating,1276,212,280,56
+Restaurants & delivery,slicer,City,Values,DIM_RESTAURANTS.CITY,1100,93,207,70
+Restaurants & delivery,tableEx,Top restaurants by delivered orders and their ratings,Values,DIM_RESTAURANTS.RESTAURANT_NAME,58,646,1484,197
+Restaurants & delivery,tableEx,Top restaurants by delivered orders and their ratings,Values,DIM_RESTAURANTS.CITY,58,646,1484,197
+Restaurants & delivery,tableEx,Top restaurants by delivered orders and their ratings,Values,KPI_Measures.Delivered Orders,58,646,1484,197
+Restaurants & delivery,tableEx,Top restaurants by delivered orders and their ratings,Values,KPI_Measures.Average Delivery Time,58,646,1484,197
+Restaurants & delivery,tableEx,Top restaurants by delivered orders and their ratings,Values,KPI_Measures.Total Reviews,58,646,1484,197
+Restaurants & delivery,tableEx,Top restaurants by delivered orders and their ratings,Values,KPI_Measures.Average Review Rating,58,646,1484,197
+Restaurants & delivery,card,Average Delivery Time,Values,KPI_Measures.Average Delivery Time,660,212,280,56
+Restaurants & delivery,clusteredBarChart,Average delivery time by city,Category,DIM_RESTAURANTS.CITY,885,370,658,197
+Restaurants & delivery,clusteredBarChart,Average delivery time by city,Y,KPI_Measures.Average Delivery Time,885,370,658,197
+Restaurants & delivery,card,Average Sales Per Active Restaurant,Values,KPI_Measures.Average Sales Per Active Restaurant,352,212,280,56
+Restaurants & delivery,card,Total Reviews,Values,KPI_Measures.Total Reviews,968,212,280,56
+Restaurants & delivery,card,Active Restaurants,Values,KPI_Measures.Active Restaurants,44,212,280,56
+Restaurants & delivery,slicer,Year,Values,DIM_DATE.YEAR,1337,93,207,70
+Restaurants & delivery,clusteredBarChart,Leading restaurants by delivered orders,Category,DIM_RESTAURANTS.RESTAURANT_NAME,57,370,774,197
+Restaurants & delivery,clusteredBarChart,Leading restaurants by delivered orders,Y,KPI_Measures.Delivered Orders,57,370,774,197
