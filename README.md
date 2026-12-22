@@ -1,4 +1,4 @@
-# Zomato | Food delivery analytics
+# Zomato | Food Delivery Performance Analytics
 
 **Nakul Pawar** · Data engineering and business intelligence · Independent portfolio project
 
